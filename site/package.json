@@ -13,21 +13,21 @@
     "node": ">=22"
   },
   "dependencies": {
-    "@astrojs/starlight": "^0.42.8",
+    "@astrojs/starlight": "^0.43.2",
     "@noble/hashes": "^2.4.0",
     "@sqlite.org/sqlite-wasm": "3.54.1-build1",
-    "@supabase/supabase-js": "^2.118.0",
+    "@supabase/supabase-js": "^2.119.2",
     "@xmldom/xmldom": "^0.9.12",
-    "astro": "^7.4.4",
+    "astro": "^7.4.13",
     "fflate": "^0.8.3",
-    "mediabunny": "^1.65.0",
+    "mediabunny": "^1.66.5",
     "onnxruntime-web": "^1.31.1",
     "sharp": "^0.35.5",
-    "vexflow": "5.0.0"
+    "vexflow": "5.11.0"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
-    "typescript": "^6.0.3",
+    "typescript": "^7.0.2",
     "vite": "^8.3.5"
   }
 }
